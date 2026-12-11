@@ -1,1 +1,1 @@
-{"name":"1000 días para vencer a 100 000","short_name":"Reto 1000 días","lang":"es","start_url":"./","display":"standalone","background_color":"#090d0b","theme_color":"#101410","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{"name":"1000 días para vencer a 100 000","short_name":"1000 días","start_url":"./","scope":"./","display":"standalone","background_color":"#090d0b","theme_color":"#090d0b","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
